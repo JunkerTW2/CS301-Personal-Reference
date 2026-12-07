@@ -1,20 +1,23 @@
 ---
-title: "Deep Dive: Computational Recursion"
-aliases:
-  - Recursion
-  - Recursive Thinking
-  - Call Stack Mechanics
 tags:
-  - computer-science
-  - algorithms
-  - data-structures
-  - programming-paradigms
+- cs/algorithms
+- cs/data-structures
+- deep-dive
+- topic/programming-paradigms
+title: 'Deep Dive: Computational Recursion'
+aliases:
+- Recursion
+- Recursive Thinking
+- Call Stack Mechanics
 created: 2025-05-18
 updated: 2025-05-18
 status: evergreen
+course: CS301
 ---
 
 # Deep Dive: Computational Recursion
+
+Part of [[00 - Algorithms MOC]].
 
 > [!abstract] Executive Summary
 > **Recursion** is a foundational paradigm of computation where a solution to a problem depends on solutions to smaller instances of the same problem. Rather than advancing state via iteration (loops), recursive systems advance state by composing **self-referential functional frames** over an execution context. Mathematically grounded in **mathematical induction**, its physical realization relies heavily on the **call stack**.

@@ -1,13 +1,17 @@
 ---
 tags:
-  - cs/architecture
-  - cs/toy-machine
-  - moc
+- cs/architecture
+- cs/toy-machine
+- moc
 aliases:
-  - TOY Machine Index
+- TOY Machine Index
+course: CS301
+module: 9
 ---
 
 # TOY Machine-Language Programming & Virtual Machine
+
+Part of [[00 - Computer Architecture MOC]].
 
 > [!abstract] Big Picture
 > This guide covers how high-level programming abstractions (functions, I/O streams, arrays, and linked structures) are built from a minimal 16-instruction machine language, and how that hardware architecture is implemented in software as a **virtual machine** (simulator).

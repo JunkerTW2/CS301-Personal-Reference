@@ -1,5 +1,17 @@
-Computability and Decidability
-#cs #theory-of-computation #computability #turing-machines #halting-problem #reference
+---
+tags:
+- cs/theory
+- reference
+- topic/computability
+- topic/turing-machines
+- topic/halting-problem
+course: CS301
+module: 7
+---
+
+# Computability and Decidability
+
+Part of [[00 - Theory of Computation MOC]].
 
 ---
 

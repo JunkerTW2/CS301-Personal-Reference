@@ -1,9 +1,11 @@
 ---
 tags:
-  - cs/architecture
-  - cs/java
-  - cs/virtual-machine
-  - implementation
+- cs/architecture
+- cs/java
+- cs/virtual-machine
+- implementation
+course: CS301
+module: 9
 ---
 
 # Implementing TOY in Java (`TOY.java`)

@@ -1,18 +1,20 @@
 ---
 tags:
-  - java
-  - oop
-  - computer-science
-  - study-notes
+- cs/java
+- cs/oop
+- reference
 aliases:
-  - static
-  - instance
-  - class-vs-object
+- static
+- instance
+- class-vs-object
 date: 2026-03-30
 status: reviewed
+course: CS301
 ---
 
 # Java Core: Instance vs. Static
+
+Part of [[00 - Java MOC]].
 
 The fundamental difference between **Instance** and **Static** in Java comes down to **Ownership and Memory**:
 * **Instance** = Owned by an **individual object** (a unique copy lives on the Heap).

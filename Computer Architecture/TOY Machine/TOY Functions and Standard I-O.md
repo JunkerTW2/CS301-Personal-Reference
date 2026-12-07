@@ -1,9 +1,11 @@
 ---
 tags:
-  - cs/architecture
-  - cs/toy-machine
-  - functions
-  - io
+- cs/architecture
+- cs/toy-machine
+- functions
+- io
+course: CS301
+module: 9
 ---
 
 # Functions and Standard I/O in TOY

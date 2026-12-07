@@ -1,11 +1,13 @@
 ---
 tags:
-  - cs/architecture
-  - cs/toy-machine
-  - reference
+- cs/architecture
+- cs/toy-machine
+- reference
 aliases:
-  - TOY Reference Card
-  - TOY ISA
+- TOY Reference Card
+- TOY ISA
+course: CS301
+module: 9
 ---
 
 # TOY Instruction Set Reference

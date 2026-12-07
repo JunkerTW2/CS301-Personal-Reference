@@ -1,9 +1,11 @@
 ---
 tags:
-  - cs/architecture
-  - cs/virtual-machine
-  - cs/security
-  - simulation
+- cs/architecture
+- cs/virtual-machine
+- cs/security
+- simulation
+course: CS301
+module: 9
 ---
 
 # TOY Virtual Machine Concepts

@@ -1,5 +1,16 @@
+---
+tags:
+- cs/theory
+- cs/java
+- reference
+- topic/regex
+course: CS301
+module: 6
+---
+
 # 🔤 Regular Expressions (Regex) - Theory & Java
-#cs #regex #java #theory-of-computation #reference
+
+Part of [[00 - Theory of Computation MOC]].
 
 ---
 

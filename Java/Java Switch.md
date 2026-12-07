@@ -1,16 +1,20 @@
 ---
 tags:
-  - java/syntax
-  - java/control-flow
-  - cheatsheet
+- cs/java
+- cheatsheet
+- topic/syntax
+- topic/control-flow
 aliases:
-  - Java Switch
-  - Switch Statement
-  - Switch Expression
-date_created: <% tp.file.creation_date() %>
+- Java Switch
+- Switch Statement
+- Switch Expression
+created: 2026-10-12
+course: CS301
 ---
 
 # Java `switch`
+
+Part of [[00 - Java MOC]].
 
 The `switch` construct allows multi-way branching based on the value of an expression. 
 

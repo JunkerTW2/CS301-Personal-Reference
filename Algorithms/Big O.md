@@ -1,20 +1,23 @@
 ---
-title: "The Cognitive Mechanics of Big O: Complexity Analysis Engine"
-aliases:
-  - Big O Analysis
-  - Asymptotic Complexity
-  - Time and Space Complexity
 tags:
-  - computer-science
-  - algorithms
-  - mental-models
-  - performance
+- cs/algorithms
+- deep-dive
+- topic/mental-models
+- topic/performance
+title: 'The Cognitive Mechanics of Big O: Complexity Analysis Engine'
+aliases:
+- Big O Analysis
+- Asymptotic Complexity
+- Time and Space Complexity
 created: 2025-05-18
 updated: 2025-05-18
 status: evergreen
+course: CS301
 ---
 
 # The Cognitive Mechanics of Big O: Complexity Analysis Engine
+
+Part of [[00 - Algorithms MOC]].
 
 > [!abstract] Core Thesis
 > Determining computational complexity is not about memorizing algorithm names; it is about **tracking resource consumption as input approaches infinity ($N \to \infty$)**. The mental leap requires ignoring physical time (seconds, clock cycles) and analyzing the **rate of growth of fundamental operations and memory frames** through deductive pattern recognition.

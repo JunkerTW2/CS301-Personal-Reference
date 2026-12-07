@@ -1,16 +1,20 @@
 ---
 tags:
-  - java/basics
-  - java/cli
-  - cheatsheet
+- cs/java
+- cheatsheet
+- topic/basics
+- topic/cli
 aliases:
-  - Command Line Arguments
-  - CLI Arguments
-  - String[] args
-date_created: <% tp.file.creation_date() %>
+- Command Line Arguments
+- CLI Arguments
+- String[] args
+created: 2026-10-12
+course: CS301
 ---
 
 # Java Command Line Arguments
+
+Part of [[00 - Java MOC]].
 
 Command line arguments allow passing parameters into your program at runtime before it executes. They are passed directly into the entry point method: `public static void main(String[] args)`.
 

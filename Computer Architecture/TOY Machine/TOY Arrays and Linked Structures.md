@@ -1,10 +1,12 @@
 ---
 tags:
-  - cs/architecture
-  - cs/toy-machine
-  - data-structures
-  - arrays
-  - linked-lists
+- cs/architecture
+- cs/toy-machine
+- data-structures
+- arrays
+- linked-lists
+course: CS301
+module: 9
 ---
 
 # Arrays and Linked Structures in TOY

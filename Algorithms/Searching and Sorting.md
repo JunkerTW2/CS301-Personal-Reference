@@ -1,20 +1,23 @@
 ---
-title: "The Comprehensive Atlas of Searching and Sorting Algorithms"
-aliases:
-  - Searching and Sorting
-  - Sorting Algorithms
-  - Binary Search Paradigms
 tags:
-  - computer-science
-  - algorithms
-  - data-structures
-  - performance
+- cs/algorithms
+- cs/data-structures
+- deep-dive
+- topic/performance
+title: The Comprehensive Atlas of Searching and Sorting Algorithms
+aliases:
+- Searching and Sorting
+- Sorting Algorithms
+- Binary Search Paradigms
 created: 2025-05-18
 updated: 2025-05-18
 status: evergreen
+course: CS301
 ---
 
 # The Comprehensive Atlas of Searching and Sorting Algorithms
+
+Part of [[00 - Algorithms MOC]].
 
 > [!abstract] Executive Summary
 > Sorting and searching form the bedrock of computational efficiency. A naive search in an unordered set requires linear scans $\mathcal{O}(N)$, while imposing order transforms queries to logarithmic time $\mathcal{O}(\log N)$. Understanding these algorithms requires analyzing **invariants**, **memory locality**, **stability**, and the physical mechanics of the **information-theoretic lower bound** ($\Omega(N \log N)$).

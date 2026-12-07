@@ -1,5 +1,14 @@
+---
+tags:
+- cs/theory
+- reference
+course: CS301
+module: 6
+---
+
 # 🧠 Theory of Computing: DFA vs. NFA vs. Turing Machine
-#cs #theory-of-computation #sedgewick #reference
+
+Part of [[00 - Theory of Computation MOC]].
 
 ---
 

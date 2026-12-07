@@ -1,19 +1,22 @@
 ---
 tags:
-  - cs301
-  - java
-  - stdlib
-  - input-output
-  - graphics
+- cs/java
+- reference
+- topic/stdlib
+- topic/input-output
+- topic/graphics
 aliases:
-  - StdIn
-  - StdOut
-  - StdDraw
-  - Standard IO
-date_created: 2026-10-11
+- StdIn
+- StdOut
+- StdDraw
+- Standard IO
+created: 2026-10-11
+course: CS301
 ---
 
 # Standard I/O & Graphics: StdIn, StdOut, StdDraw
+
+Part of [[00 - Java MOC]].
 
 The Princeton standard libraries (`stdlib.jar` / `introcs`) provide unified, beginner-friendly tools for standard input, terminal output, and 2D canvas drawing. They bridge the gap between command-line execution and interactive programs.
 

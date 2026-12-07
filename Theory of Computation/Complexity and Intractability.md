@@ -1,5 +1,19 @@
+---
+tags:
+- cs/theory
+- reference
+- topic/complexity
+- topic/p-vs-np
+- topic/intractability
+- topic/sat
+- topic/np-completeness
+course: CS301
+module: 7
+---
+
 # Complexity and Intractability
-#cs #theory-of-computation #complexity #p-vs-np #intractability #sat #np-completeness #reference
+
+Part of [[00 - Theory of Computation MOC]].
 
 ---
 
